@@ -1,5 +1,4 @@
-# M.Nithin-Kumar-Reddy
-hello world,this is my profile
+
 # Hi, I'm Nithin Kumar Reddy 👋
 
 🎓 B.Tech Artificial Intelligence Student
